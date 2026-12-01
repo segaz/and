@@ -254,8 +254,6 @@ https://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uh
 http://194.143.148.28:8080/MCM/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыка"tvg-logo="https://iptvx.one/picons/mcm-pop.png",Kronehit
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:-1 group-title="Музыка",Музыка первого
-http://176.118.197.101/1HD/index.m3u8
 #EXTINF:-1 group-title="Музыка"tvg-logo="https://iptvx.one/picons/c-music-tv.png",Радио Мир
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 group-title="Музыка"tvg-logo="https://iptvx.one/picons/c-music-tv.png",Радио Центр
@@ -291,13 +289,8 @@ https://mfe01.cliptv.az/dash/Kinoseriya_SDkukuku6.ism/playlist.mpd
 https://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
 #EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Кинокомедия
 https://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
-
-#EXTINF:-1 group-title="Кино", .red
-http://5.188.159.128:8070/RED/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/kinopokaz.png" group-title="Кино",Киноман
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/kinomiks.png" group-title="Кино", Кинопремьера
-http://5.188.159.128:8070/KINOPREMIERA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/tv1000-action.png" group-title="Кино" audio-track="rus", viju TV1000 action HD 
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" group-title="Кино" audio-track="rus", viju TV1000 русское HD 
@@ -308,7 +301,6 @@ http://ukr2.ukrainske.tv/493/video.m3u8
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=RQCq178-MG9KTBmMZL4WRw&e=2072832904&scheme=https
 #EXTINF:0 group-title="Кино" tvg-logo="https://iptvx.one/picons/sovkino.png", Советское кино
 https://stitch.teletarget.ru/vintera/sovietmovie/17696847156167dd9935fac28723490766c9879588bc1d723892ef11c0282861/lvl1.m3u8
-
 #EXTINF:-1 group-title="Кино",Русский роман
 http://185.46.16.239:8000/Russkiy_roman
 #EXTINF:-1 group-title="Кино",Еврокино
@@ -358,12 +350,6 @@ http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Следствие вели... 
 https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",ВЕДЬМАК
-http://5.188.158.65:4040/IPTVPLAYVEDMAK.tv/video.m3u8?token=lqRGka5-YwwqF0
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",10 КОРОЛЕВСТВО
-http://5.188.158.65:4040/IPTVPLAY10KOROLEVSTVO.tv/video.m3u8?token=lqRGka5-YwwqF0
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Великая Отечественная
-http://5.188.158.65:4040/IPTVPLAYVOV.tv/video.m3u8?token=lqRGka5-YwwqF0
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",JTX Online
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноМистика
