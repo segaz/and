@@ -232,11 +232,7 @@ https://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино"tvg-id="krasnaya-linia",Красная линия
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Победа
-http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 group-title="Кино",Победа
 https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 group-title="Кино",День Победы
-http://s2.00x00.es/10177/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
@@ -260,38 +256,16 @@ https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",LIVETVAZ
 https://tv.mobyservice.ru/livetv/index.m3u8
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",CinemanAM
-http://185.57.68.33:80/255/playlist.m3u8
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноЗал
-http://185.57.68.33/237/mpegts
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",TV PRO
-http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Ты супер !
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Следствие вели... 
 https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",JTX Online
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноМистика
-https://cityeden.catcast.tv/content/40783/index.m3u8?token=4553db048605eecf46c822b88833ce1d
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноКомедия
-https://cityeden.catcast.tv/content/41331/index.m3u8?token=8f96495eee510a33fb3017982ce61eac
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноСемья
-https://autopilot.catcast.tv/content/38128/index.m3u8?token=2c25bdb20383b2533f44f6073ddfa2b6
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноАрт
-https://cityeden.catcast.tv/content/38398/index.m3u8?token=8bf1c1fd44f97f9b58fab4a266a4567e
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноАзия
-https://cityeden.catcast.tv/content/34393/index.m3u8?token=dbf2611bd4f1aab379cb289c3e79d512
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноФантастика
-https://cityeden.catcast.tv/content/45268/index.m3u8?token=83cbe0179bd863b7c1acb9894d7c7ba6
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноДрама
-https://cityeden.catcast.tv/content/45269/index.m3u8?token=28470f31cea5990d1be54eb04a48514a
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Кинолаффка
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=SHsCMnRorfwMcPrJz9yoGg&e=2070104027&scheme=https
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Киножелезо
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=nVulkthwHvONsThcR6A38A&e=2070104121&scheme=https
-#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Детективы КД
-https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wbVW8VM26OpdW5kxFYEmSQ&e=2069694293&scheme=https
+#EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",NikNik
+https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Kseans
 https://fl1003.bozztv.com/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
@@ -321,73 +295,6 @@ https://fl1003.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 https://fl1003.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноЗал 37
 https://fl1003.bozztv.com/ushba65/index.m3u8
-
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",MovieToper
-http://kinowalk.hopto.org/movietoper_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",serial4u
-http://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Comedy24/7
-http://kinowalk.hopto.org/cmexye4ku_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Vkanal
-http://kinowalk.hopto.org/video_channel_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Aisman
-http://kinowalk.hopto.org/aisman_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",KinoWalk
-http://kinowalk.hopto.org/kinowalk_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Skripah 
-http://kinowalk.hopto.org/scripachtv_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",TaTapuH
-http://kinowalk.hopto.org/3jiou_tatapuh_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",dj Zour
-http://kinowalk.hopto.org/zsmedia_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Назад в СССР
-http://kinowalk.hopto.org/backtotheussr_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Nacrau.24/7
-http://kinowalk.hopto.org/ddator_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",MAX
-http://kinowalk.hopto.org/maximum_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",TopLiVE
-http://kinowalk.hopto.org/topmomentlive_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",TimeToMovie
-http://kinowalk.hopto.org/timetomovie_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",BlockBuster
-http://kinowalk.hopto.org/blockbusterstime_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",SeleCao 1
-http://kinowalk.hopto.org/selecaotv_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",SeleCao 2
-http://kinowalk.hopto.org/selecaotv1_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",КиноЛампа
-http://kinowalk.hopto.org/kinolampa_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Aleksey24ru
-http://kinowalk.hopto.org/aleksey_24rus_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",VHSForever
-http://kinowalk.hopto.org/vhs-forever_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",lampoTV
-http://kinowalk.hopto.org/lampotv_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Swat2k
-http://kinowalk.hopto.org/swat2k_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Модерн1
-http://kinowalk.hopto.org/ostorozhnomodern2_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",VArsenel
-http://kinowalk.hopto.org/videoarsenal_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",SerialTV
-http://kinowalk.hopto.org/serialtv_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",KinoJam
-http://kinowalk.hopto.org/kinojam_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",VRomeo
-http://kinowalk.hopto.org/romantic_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",NikNik
-https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Play4Fun
-http://kinowalk.hopto.org/play4fun_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",Кикман
-http://kinowalk.hopto.org/kycman_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",JTX
-http://kinowalk.hopto.org/jtxonline_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",MultFilm
-http://kinowalk.hopto.org/mezontrop_live
-#EXTINF:-1 group-title="Kinowalk" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",KиноVHS -
-http://kinowalk.hopto.org/and7610_live
 
 #EXTINF:-1  tvg-logo="https://segaz.3dn.ru/icons/5.png" group-title="МультЗал", 38 попугаев
 https://mults.info/mp4/38_popugaev.mp4
