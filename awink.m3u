@@ -207,13 +207,13 @@ http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
 
 #EXTINF:-1 group-title="Музыка" tvg-logo="https://segaz.3dn.ru/icons/logo/mtv.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Муз ТВ 
 #EXTVLCOPT:http-user-agent=WINK/1.28.2 (AndroidTV/11) HlsWinkPlayer
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8 
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 group-title="Музыка" ,rШансон ТВ
+https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 http://185.46.48.18:80/shanson/mono.m3u8
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
-http://91.205.196.7:8000/play/a01w
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 http://176.113.48.221:8986/118
 #EXTINF: -1 group-title="Музыка",Кино концерт в Лужниках
