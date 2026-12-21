@@ -209,76 +209,76 @@ https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Музыка"tvg-logo="https://iptvx.one/picons/c-music-tv.png",Радио Юмор FM
 https://player.humorfm.by/mylive/humStudio-low/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Кино",.Black
+#EXTINF:-1 group-title="Фильмы",.Black
 http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",.Sci-Fi
+#EXTINF:-1 group-title="Фильмы",.Sci-Fi
 http://mfe01.cliptv.az/dash/Sony_Sci_Fi_SDifz36n.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Amedia 1
+#EXTINF:-1 group-title="Фильмы",Amedia 1
 http://mfe02.cliptv.az/dash/A1_SDoioioi65.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Amedia 2
+#EXTINF:-1 group-title="Фильмы",Amedia 2
 http://mfe01.cliptv.az/dash/Amedia_2_SD_PIgjf67deV.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",TV1000
+#EXTINF:-1 group-title="Фильмы",TV1000
 http://mfe02.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",TV1000 Русское кино
+#EXTINF:-1 group-title="Фильмы",TV1000 Русское кино
 http://mfe01.cliptv.az/dash/TV1000_Russkoe_Kino_SD_ghhkklhgjh.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Кинохит
+#EXTINF:-1 group-title="Фильмы",Кинохит
 http://mfe01.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Кинопремьера HD
+#EXTINF:-1 group-title="Фильмы",Кинопремьера HD
 http://mfe02.cliptv.az/dash/Kinopremiera_HDsdhjop567.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Киносемья
+#EXTINF:-1 group-title="Фильмы",Киносемья
 http://mfe01.cliptv.az/dash/Kinosemya_SD_PIVhjdh8f7eg.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Индийское кино
+#EXTINF:-1 group-title="Фильмы",Индийское кино
 http://mfe01.cliptv.az/dash/Indiyskoe_Kino_SDfdghj4.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Киносвидание
+#EXTINF:-1 group-title="Фильмы",Киносвидание
 http://mfe02.cliptv.az/dash/Kinosvidaniye_SDdho39d.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Мужское кино
+#EXTINF:-1 group-title="Фильмы",Мужское кино
 http://mfe02.cliptv.az/dash/Mujskoye_Kino_SDpoiu876.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Родное кино
+#EXTINF:-1 group-title="Фильмы",Родное кино
 http://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Наше новое кино
+#EXTINF:-1 group-title="Фильмы",Наше новое кино
 http://mfe01.cliptv.az/dash/Nashe_Novoe_Kino_SDfgffgfgf23.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Кинокомедия
+#EXTINF:-1 group-title="Фильмы",Кинокомедия
 http://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",TV XXI
+#EXTINF:-1 group-title="Фильмы",TV XXI
 http://mfe01.cliptv.az/dash/TV_XXI_SDghtydf56.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Еврокино
+#EXTINF:-1 group-title="Фильмы",Еврокино
 http://mfe01.cliptv.az/dash/Evrokino_SDas67gh.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",VIP Serial HD
+#EXTINF:-1 group-title="Фильмы",VIP Serial HD
 http://mfe02.cliptv.az/dash/MGM_HDqwervbyu78.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Amedia Premium HD
+#EXTINF:-1 group-title="Фильмы",Amedia Premium HD
 http://mfe02.cliptv.az/dash/Amedia_Premium_HD_PIVghghgh56.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Cinema
+#EXTINF:-1 group-title="Фильмы",Cinema
 http://mfe01.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Ностальгия
+#EXTINF:-1 group-title="Фильмы",Ностальгия
 http://mfe01.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино"tvg-id="nostalgia",Ностальгия
+#EXTINF:-1 group-title="Фильмы"tvg-id="nostalgia",Ностальгия
 https://mfe02.cliptv.az/dash/Nostalgiya_SDhdj020060.ism/playlist.mpd
 
-#EXTINF:-1 group-title="Кино"tvg-id="ntv-xit",НТВ Хит
+#EXTINF:-1 group-title="Фильмы"tvg-id="ntv-xit",НТВ Хит
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Кино"tvg-id="ntv-serial",НТВ Сериал
+#EXTINF:-1 group-title="Фильмы"tvg-id="ntv-serial",НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносемья
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносемья
 https://mfe01.cliptv.az/dash/Kinosemya_SD_PIVhjdh8f7eg.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Индийское кино
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Индийское кино
 https://mfe01.cliptv.az/dash/Indiyskoe_Kino_SDfdghj4.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносвидание
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносвидание
 https://mfe02.cliptv.az/dash/Kinosvidaniye_SDdho39d.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносерия
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Киносерия
 https://mfe01.cliptv.az/dash/Kinoseriya_SDkukuku6.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Родное кино
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Родное кино
 https://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Кинокомедия
+#EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Кинокомедия
 https://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/tayna.png" group-title="Кино",Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=RQCq178-MG9KTBmMZL4WRw&e=2072832904&scheme=https
-#EXTINF:-1 group-title="Кино",Cinema
+#EXTINF:-1 group-title="Фильмы",Cinema
 https://mfe01.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
-#EXTINF:-1 group-title="Кино",Кино ТВ
+#EXTINF:-1 group-title="Фильмы",Кино ТВ
 https://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кино"tvg-id="krasnaya-linia",Красная линия
+#EXTINF:-1 group-title="Фильмы"tvg-id="krasnaya-linia",Красная линия
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Кино",Победа
+#EXTINF:-1 group-title="Фильмы",Победа
 https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
 
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Смотрим
@@ -342,6 +342,7 @@ https://fl1003.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 https://fl1003.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноЗал 37
 https://fl1003.bozztv.com/ushba65/index.m3u8
+
 #EXTINF:-1 group-title="Радио" tvg-logo="https://i.postimg.cc/NjB6YHj7/radio.png", Ретро FM
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Retro_FM.m3u8&serviceArea=MSK-SA-1
 #EXTINF:-1 group-title="Радио" tvg-logo="https://i.postimg.cc/NjB6YHj7/radio.png", Maximum
