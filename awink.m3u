@@ -111,7 +111,6 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1 group-title="Общие"tvg-logo="https://iptvx.one/picons/pervy-info-by.png"tvg-id="pervy-info-by", Первый информационный
 https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w499524774_b5160000_sleng.m3u8
-
 #EXTINF:-1 group-title="Спорт" tvg-name="" tvg-logo=" "catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Матч!
 #EXTVLCOPT:http-user-agent=WINK/1.28.2 (AndroidTV/11) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
@@ -134,11 +133,16 @@ https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="Спорт",Телеканал КХЛ
 https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+#EXTINF:-1 group-title="Спорт",Матч! футбол 1
+http://tv.ttk.mx:9108
+#EXTINF:-1 group-title="Спорт",МАТЧ! футбол 2
+http://tv.ttk.mx:9111
+#EXTINF:-1 group-title="Спорт",Матч! Футбол 3
+http://tv.ttk.mx:9112
 #EXTINF:-1 group-title="Спорт" tvg-logo="https://iptvx.one/picons/mir-basketbola.png",Старт Basket
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8?live=15&ref=https://tvstart.ru/channels/start-basket-test/
 #EXTINF:-1 group-title="Спорт" tvg-logo="https://iptvx.one/picons/start-triumf.png" ,Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph/
-
 #EXTINF:-1 group-title="Детские" tvg-logo="https://images.vfl.ru/ii/1646029259/c14fb4fd/38248170.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2х2 
 #EXTVLCOPT:http-user-agent=WINK/1.28.2 (AndroidTV/11) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
@@ -161,7 +165,6 @@ https://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/smaylik-tv.png"group-title="Детские",Смайл ТВ
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
-
 #EXTINF:-1 group-title="Разные" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png", ЛюксТВ Тутаев (8.00-20.00) 
 https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:-1 group-title="Разные" tvg-logo="https://images.vfl.ru/ii/1598770813/b98e2d69/31487809.png",Wink
@@ -194,7 +197,6 @@ https://v4.proofix.ru/0mir/index.m3u8
 https://media.16pm.ru/live/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Разные", 8 Канал
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
-
 #EXTINF:-1 group-title="Музыка" tvg-logo="https://segaz.3dn.ru/icons/logo/mtv.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Муз ТВ 
 #EXTVLCOPT:http-user-agent=WINK/1.28.2 (AndroidTV/11) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
@@ -234,7 +236,6 @@ https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 https://centrfm.dc.beltelecom.by/centrfm/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Музыка"tvg-logo="https://iptvx.one/picons/c-music-tv.png",Радио Юмор FM
 https://player.humorfm.by/mylive/humStudio-low/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="Фильмы",.Black
 http://mfe01.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
 #EXTINF:-1 group-title="Фильмы",.Sci-Fi
@@ -279,7 +280,6 @@ http://mfe01.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
 http://mfe01.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
 #EXTINF:-1 group-title="Фильмы"tvg-id="nostalgia",Ностальгия
 https://mfe02.cliptv.az/dash/Nostalgiya_SDhdj020060.ism/playlist.mpd
-
 #EXTINF:-1 group-title="Фильмы"tvg-id="ntv-xit",НТВ Хит
 https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Фильмы"tvg-id="ntv-serial",НТВ Сериал
@@ -296,7 +296,7 @@ https://mfe01.cliptv.az/dash/Kinoseriya_SDkukuku6.ism/playlist.mpd
 https://mfe02.cliptv.az/dash/Rodnoe_Kino_SDqw45yu.ism/playlist.mpd
 #EXTINF:-1 group-title="Фильмы" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png",Кинокомедия
 https://mfe02.cliptv.az/dash/Kinokomediya_SDdfdf678h.ism/playlist.mpd
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/tayna.png" group-title="Кино",Тайна
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/tayna.png" group-title="Фильмы",Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=RQCq178-MG9KTBmMZL4WRw&e=2072832904&scheme=https
 #EXTINF:-1 group-title="Фильмы",Cinema
 https://mfe01.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
@@ -306,7 +306,6 @@ https://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Фильмы",Победа
 https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-1k_v5.m3u8
-
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Смотрим
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",ТвоёТВ
@@ -339,7 +338,6 @@ https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=SHsCMnRorfwMcPrJz9yoGg&e=2070104027&scheme=https
 #EXTINF:-1 group-title="КиноЗал" tvg-logo="https://images.vfl.ru/ii/1638786275/7ce68888/36979397.png",NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Kseans
 https://fl1003.bozztv.com/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",Rvision
@@ -368,7 +366,6 @@ https://fl1003.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 https://fl1003.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bozztv" tvg-logo="https://images.vfl.ru/ii/1580101196/7f8c19c4/29338010.png",КиноЗал 37
 https://fl1003.bozztv.com/ushba65/index.m3u8
-
 #EXTINF:-1 group-title="Радио" tvg-logo="https://i.postimg.cc/NjB6YHj7/radio.png", Ретро FM
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Retro_FM.m3u8&serviceArea=MSK-SA-1
 #EXTINF:-1 group-title="Радио" tvg-logo="https://i.postimg.cc/NjB6YHj7/radio.png", Maximum
@@ -421,7 +418,6 @@ https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
 https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e015173
 #EXTINF:-1 group-title="Радио" tvg-logo="https://i.postimg.cc/NjB6YHj7/radio.png",Русские Хиты
 http://stream.ehrhiti.lv:8000/khr.mp3
-
 #EXTINF:-1 group-title="Следствие вели" tvg-logo="https://i.postimg.cc/J0wh1RGr/slveli.jpg" ,1 Серия Следствие вели с Леонидом Каневским 
 http://data04-cdn.11cdn.org/fi2lm/c2274b0aaee3d39b57027d58dc249322/7f_2006.01.20..001..Kremlevskiy.gambit.v1a1.30.05.24.mp4
 #EXTINF:-1 group-title="Следствие вели" tvg-logo="https://i.postimg.cc/J0wh1RGr/slveli.jpg" ,2 Серия Следствие вели с Леонидом Каневским 
